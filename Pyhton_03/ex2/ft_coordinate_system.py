@@ -13,11 +13,11 @@ def player_pos() -> tuple[float, float, float]:
         valid = True
 
         for part in parts:
-            cleaned = part.strip()
+            var = part.strip()
             try:
-                coords.append(float(cleaned))
+                coords.append(float(var))
             except ValueError as err:
-                print(f"Error on parameter '{cleaned}': {err}")
+                print(f"Error on parameter '{var}': {err}")
                 valid = False
                 break
 
